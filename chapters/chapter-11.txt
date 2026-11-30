@@ -7,15 +7,15 @@ Title:           EXERCISE
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      5,666
+Word Count:      5,668
 Paragraph Count: 262
 Scene Count:     5
 
 Scene 1: 11.1 THE HOUSE ON THE HILL  --  Words 1–845  |  Paragraphs 1–44  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-01.html
 Scene 2: 11.2 Walk A | for Roger, coffee, scone, and Mom  --  Words 846–1,297  |  Paragraphs 45–69  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-02.html
-Scene 3: 11.3 The Assessment  --  Words 1,298–2,525  |  Paragraphs 70–119  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-03.html
-Scene 4: 11.4 Walk B | for David, Roger and East Hill incline  --  Words 2,526–3,210  |  Paragraphs 120–161  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-04.html
-Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,211–5,666  |  Paragraphs 162–262  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-05.html
+Scene 3: 11.3 The Assessment  --  Words 1,298–2,527  |  Paragraphs 70–119  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-03.html
+Scene 4: 11.4 Walk B | for David, Roger and East Hill incline  --  Words 2,528–3,212  |  Paragraphs 120–161  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-04.html
+Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,213–5,668  |  Paragraphs 162–262  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-05.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -173,15 +173,15 @@ Footsteps in the hallway. A pause. The door, already ajar, swung inward with the
 
 “David?”
 
-Linn’s voice, carrying the question carefully, tested the space before he entered. When no response came, he stepped inside, closed the door behind him with the heel of his shoe, and moved down the hallway, balancing the cardboard coffee tray in one hand and hitching his violin case securely against his hip until he reached the opening into the main room.
+Roger’s voice, carrying the question carefully, tested the space before he entered. When no response came, he stepped inside, closed the door behind him with the heel of his shoe, and moved down the hallway, balancing the cardboard coffee tray in one hand and hitching his violin case securely against his hip until he reached the opening into the main room.
 
-David turned his head. The movement cost him as ribs protested, vision blurring at the edges. Linn stood to the side of the spiral staircase, the cardboard tray in hand, his expression cycling through recognition: the split lip, the swollen eye, the way David held his left side, the door that hadn’t been locked.
+David turned his head. The movement cost him as ribs protested, vision blurring at the edges. Roger stood to the side of the spiral staircase, the cardboard tray in hand, his expression cycling through recognition: the split lip, the swollen eye, the way David held his left side, the door that hadn’t been locked.
 
 The coffee tray and scone went to the desk without comment. Linn unslung his violin case and canvas tote, setting them beside David’s papers. He crossed the room with quiet purpose, his gaze already taking inventory of the damage.
 
-“Sit up for me,” Linn said.
+“Sit up for me,” Roger said.
 
-Linn’s fingers went to David’s face first, tilting his chin toward the window’s light. He traced the orbital bone with quiet concentration, checking for fracture, then leaned in to inspect the split skin above David’s left eyebrow. The blood had dried into a stiff, jagged crust.
+His’s fingers went to David’s face first, tilting his friend's blood-crusted chin toward the window’s light. He traced the orbital bone with quiet concentration, checking for fracture, then leaned in to inspect the split skin above David’s left eyebrow. The blood had dried into a stiff, jagged crust.
 
 “Hold still,” Linn murmured.
 
@@ -191,7 +191,7 @@ He reached into his canvas bag for the first-aid kit—an old tin kept in music 
 
 “Left side. Two, maybe three.”
 
-Linn nodded, laying out gauze and elastic wrap on the coffee table.
+Roger nodded, laying out gauze and elastic wrap on the coffee table.
 
 “Shirt off,” Linn said.
 
