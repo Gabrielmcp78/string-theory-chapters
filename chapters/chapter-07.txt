@@ -7,13 +7,13 @@ Title:           Alteration Finds
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      4,265
+Word Count:      4,267
 Paragraph Count: 249
 Scene Count:     3
 
-Scene 1: 7.1 THE INSTRUMENT SHOP | Buffalo, NY · Present Day  --  Words 1–1,600  |  Paragraphs 1–60  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-01.html
-Scene 2: 7.2   THE WORKSHOP   |   Buffalo, NY  --  Words 1,601–2,109  |  Paragraphs 61–93  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-02.html
-Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 2,110–4,265  |  Paragraphs 94–249  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-03.html
+Scene 1: 7.1 THE INSTRUMENT SHOP | Buffalo, NY · Present Day  --  Words 1–1,602  |  Paragraphs 1–60  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-01.html
+Scene 2: 7.2   THE WORKSHOP   |   Buffalo, NY  --  Words 1,603–2,111  |  Paragraphs 61–93  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-02.html
+Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 2,112–4,267  |  Paragraphs 94–249  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-03.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -21,7 +21,7 @@ Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 2,110–4,265  |  Par
 
 7.1 THE INSTRUMENT SHOP | Buffalo, NY · Present Day
 
-Fog drifted through downtown Buffalo, gathering beneath the street lamps and dissolving the upper stories into darkness. David wandered along Main Street with his collar turned against the cold, his dinner sitting heavily beneath his ribs. Traffic had thinned to the occasional car, its tires whispering over wet pavement before the sound disappeared into the mist.
+Fog drifted through downtown Buffalo, gathering beneath the street lamps and dissolving the upper stories of buildings into darkness. David wandered along Main Street with his collar turned against the cold, his dinner sitting heavily beneath his ribs. Traffic had thinned to the occasional car, its tires whispering over wet pavement before the sound disappeared into the mist.
 
 Ahead, the enormous illuminated marquee of Shea's Theatre blazed through the fog, its rows of bulbs recalling the carnival midway at the county fair his father had taken him to as a boy. For an instant he caught the smell of wet sawdust and spun sugar, Arthur laughing somewhere above the mechanical racket of the rides. Then it faded, overtaken by the great soundscape of a sleeping city. A torn newspaper page caught on the wind, a stray cat talking to the night air, the moon, the world. A bus passed between him and the theater, spraying slush across the base of his trousers, and a deeply untethered memory across the forgotten recesses of his mind. A shop. An alley banked in white. Roger's text about a place to find a replacement C string. Tungsten.
 
