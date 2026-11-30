@@ -7,14 +7,14 @@ Title:           Now Then
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      2,547
-Paragraph Count: 215
+Word Count:      2,435
+Paragraph Count: 211
 Scene Count:     4
 
 Scene 1: 6.1 SUBJECT | Buffalo, NY · Present Day  --  Words 1–338  |  Paragraphs 1–18  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-01.html
-Scene 2: 6.2   ANSWER   |   MIT - Cambridge, MA       April 11, 2005  --  Words 339–1,456  |  Paragraphs 19–140  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-02.html
-Scene 3: 6.3   SUBJECT   |    Buffalo, NY       Present Day  --  Words 1,457–2,093  |  Paragraphs 141–180  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-03.html
-Scene 4: 6.4   ANSWER   |   NYU - New York, NY       May 24, 2005  --  Words 2,094–2,547  |  Paragraphs 181–215  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-04.html
+Scene 2: 6.2   ANSWER   |   MIT - Cambridge, MA       April 11, 2005  --  Words 339–1,344  |  Paragraphs 19–135  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-02.html
+Scene 3: 6.3   SUBJECT   |    Buffalo, NY       Present Day  --  Words 1,345–1,981  |  Paragraphs 136–176  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-03.html
+Scene 4: 6.4   ANSWER   |   NYU - New York, NY       May 24, 2005  --  Words 1,982–2,435  |  Paragraphs 177–211  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-06-scene-04.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -165,9 +165,9 @@ David's expression hardened.
 
 “That's an absurd analogy.”
 
-“It's a perfect analogy. You'd insist on tuning it first.”
+“It's a fantastic analogy. You'd insist on tuning it first.”
 
-Celeste laughed again, before turning to see David’s face drop back into to deadly, serious silence.
+Celeste laughed again, but David did not.
 
 Marcus saw the change.
 
@@ -175,7 +175,7 @@ Marcus saw the change.
 
 “What?”
 
-“I'm trying to keep you from destroying your own work. You gotta see that.”
+“I'm trying to keep you from destroying your own work.”
 
 “By keeping it hidden.”
 
@@ -187,19 +187,9 @@ Marcus pushed himself out of the chair.
 
 “You know what happens if you take this to somebody before we're ready? They'll ask one question you can't answer. One. And the entire thing becomes a joke. Not because the mathematics is wrong, but because you've given them permission to stop listening.”
 
-David turned toward him, indignation in every syllable. “Alright fine. Then tell me, oh wise wizard, how long is long enough? How much time between now and then makes truth acceptable?”
+David turned toward him.
 
-“Come on, Dave.”
-
-“What? Simple question.”
-
-“I don’t know. How am I supposed to know?”
-
-“Wait. I’m confused, Marcus. I thought you had this all perfectly in hand, man?”
-
-“That’s not fair.”
-
-“This is science brother. Fair simply doesn’t factor. Come on. How long?”
+“And how long do we wait?”
 
 “As long as it takes.”
 
@@ -213,27 +203,27 @@ David turned toward him, indignation in every syllable. “Alright fine. Then te
 
 “What if it takes thirty years?”
 
-David’s voice had risen. He heard it and hated that he could not seem to bring it down.
+His voice had risen. He heard it and hated that he could not seem to bring it down.
 
 “What if I prove it and nobody's left who remembers I was crazy for thinking it?”
 
 Marcus studied him.
 
-“Then you'll have been right. Isn’t that enough? Right and safe.”
+“Then you'll have been right.”
 
 David shook his head.
 
-“No.” David bowed his head, gripping his knees with both hands. “That's not the same as being heard.”
+“That's not the same as being heard.”
 
 Celeste set her beer on the floor.
 
 “David.”
 
-Nothing. He turned away, refusing even to meet her eyes as he moved to look out over the street beyond their dormitory courtyard.
+He did not look at her.
 
 “Come here.”
 
-He lingered by the window for another moment, watching a bus disappear behind the neighboring building. Then he returned to the floor and sat beside her.
+He remained by the window for another moment, watching the bus disappear behind the neighboring building. Then he returned to the floor and sat beside her.
 
 She reached for the notebook nearest his knee.
 
@@ -306,7 +296,9 @@ David hesitated, then lifted his own.
 
 The registration table was arranged with military precision, except for the line marked:
 
-LAST NAMES BEGINNING WITH UNCERTAINTY PRINCIPLE.
+LAST NAMES BEGINNING WITH
+
+UNCERTAINTY PRINCIPLE.
 
 David hovered before deciding he belonged in the H–R line, though the volunteer behind the table glanced at his badge and said, “Oh. You’re one of those,” in a tone suggesting the category was well known but rarely defined.
 

@@ -8,17 +8,17 @@ Subtitle:        A Requiem in Seven Movements
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      3,048
-Paragraph Count: 234
+Word Count:      3,058
+Paragraph Count: 235
 Scene Count:     7
 
 Scene 1: 27.1 INTROIT: Resonance | October 5, 2076  --  Words 8–399  |  Paragraphs 2–28  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-01.html
 Scene 2: 27.2 KYRIE: Wander and Wonder  --  Words 400–765  |  Paragraphs 29–61  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-02.html
 Scene 3: 27.3 OFFERTORY:Inside  --  Words 766–1,094  |  Paragraphs 62–91  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-03.html
 Scene 4: 27.4 SEQUENCEDiscovery  --  Words 1,095–1,495  |  Paragraphs 92–114  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-04.html
-Scene 5: 27.5 SANCTUS: Reason  --  Words 1,496–2,038  |  Paragraphs 115–154  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-05.html
-Scene 6: 27.6 AGNUS DEI:Completion  --  Words 2,039–2,852  |  Paragraphs 155–218  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-06.html
-Scene 7: 27.7 LUX AETERNA: For All  --  Words 2,853–3,048  |  Paragraphs 219–234  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-07.html
+Scene 5: 27.5 SANCTUS: Reason  --  Words 1,496–2,048  |  Paragraphs 115–155  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-05.html
+Scene 6: 27.6 AGNUS DEI:Completion  --  Words 2,049–2,862  |  Paragraphs 156–219  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-06.html
+Scene 7: 27.7 LUX AETERNA: For All  --  Words 2,863–3,058  |  Paragraphs 220–235  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-27-scene-07.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -279,6 +279,8 @@ Wild and helpless.
 He moves down the line, his frail body energized, hauling book after book from the rail.
 
 They tumble across the velvet, flap open onto the seat and across the floor.
+
+Every one filled with her hand. Her figures. Her thoughts.
 
 And behind each one, carved carefully and true,
 

@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-11-30",
-  "total_words": 118496,
+  "total_words": 124727,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/manifest.json",
   "chapters": [
     {
@@ -13,10 +13,20 @@
       "subtitle": "",
       "word_count": 50,
       "paragraph_count": 2,
-      "scene_count": 0,
+      "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/overture.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/overture.txt",
-      "scenes": []
+      "scenes": [
+        {
+          "n": 1,
+          "heading": "0.1",
+          "word_start": 1,
+          "word_end": 50,
+          "para_start": 1,
+          "para_end": 2,
+          "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/overture-scene-01.html"
+        }
+      ]
     },
     {
       "num": 1,
@@ -24,8 +34,8 @@
       "label": "Chapter 1",
       "title": "The Ivy League",
       "subtitle": "",
-      "word_count": 2861,
-      "paragraph_count": 121,
+      "word_count": 3010,
+      "paragraph_count": 126,
       "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-01.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-01.txt",
@@ -34,9 +44,9 @@
           "n": 1,
           "heading": "1.1",
           "word_start": 1,
-          "word_end": 2861,
+          "word_end": 3010,
           "para_start": 1,
-          "para_end": 121,
+          "para_end": 126,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-01-scene-01.html"
         }
       ]
@@ -47,8 +57,8 @@
       "label": "Chapter 2",
       "title": "The Lecture",
       "subtitle": "",
-      "word_count": 5185,
-      "paragraph_count": 263,
+      "word_count": 5534,
+      "paragraph_count": 259,
       "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-02.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-02.txt",
@@ -57,9 +67,9 @@
           "n": 1,
           "heading": "2.1",
           "word_start": 1,
-          "word_end": 5185,
+          "word_end": 5534,
           "para_start": 1,
-          "para_end": 263,
+          "para_end": 259,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-02-scene-01.html"
         }
       ]
@@ -139,8 +149,8 @@
       "label": "Chapter 6",
       "title": "Now Then",
       "subtitle": "",
-      "word_count": 2443,
-      "paragraph_count": 213,
+      "word_count": 2435,
+      "paragraph_count": 211,
       "scene_count": 4,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-06.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-06.txt",
@@ -158,27 +168,27 @@
           "n": 2,
           "heading": "6.2   ANSWER   |   MIT - Cambridge, MA       April 11, 2005",
           "word_start": 339,
-          "word_end": 1352,
+          "word_end": 1344,
           "para_start": 19,
-          "para_end": 137,
+          "para_end": 135,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-06-scene-02.html"
         },
         {
           "n": 3,
           "heading": "6.3   SUBJECT   |    Buffalo, NY       Present Day",
-          "word_start": 1353,
-          "word_end": 1989,
-          "para_start": 138,
-          "para_end": 178,
+          "word_start": 1345,
+          "word_end": 1981,
+          "para_start": 136,
+          "para_end": 176,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-06-scene-03.html"
         },
         {
           "n": 4,
           "heading": "6.4   ANSWER   |   NYU - New York, NY       May 24, 2005",
-          "word_start": 1990,
-          "word_end": 2443,
-          "para_start": 179,
-          "para_end": 213,
+          "word_start": 1982,
+          "word_end": 2435,
+          "para_start": 177,
+          "para_end": 211,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-06-scene-04.html"
         }
       ]
@@ -189,8 +199,8 @@
       "label": "Chapter 7",
       "title": "Alteration Finds",
       "subtitle": "",
-      "word_count": 4104,
-      "paragraph_count": 247,
+      "word_count": 4088,
+      "paragraph_count": 245,
       "scene_count": 3,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07.txt",
@@ -217,9 +227,9 @@
           "n": 3,
           "heading": "7.3   THE HOTEL ROOM   |   Buffalo, NY",
           "word_start": 1933,
-          "word_end": 4104,
+          "word_end": 4088,
           "para_start": 90,
-          "para_end": 247,
+          "para_end": 245,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07-scene-03.html"
         }
       ]
@@ -238,7 +248,7 @@
       "scenes": [
         {
           "n": 1,
-          "heading": "8.1 · Left Hooks · May 24, 2005 · Boston, Massachusetts",
+          "heading": "8.1 · May 24, 2005 · Boston, Massachusetts",
           "word_start": 1,
           "word_end": 1862,
           "para_start": 1,
@@ -253,8 +263,8 @@
       "label": "Chapter 9",
       "title": "Remaining Returns",
       "subtitle": "",
-      "word_count": 3583,
-      "paragraph_count": 126,
+      "word_count": 3531,
+      "paragraph_count": 125,
       "scene_count": 4,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-09.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-09.txt",
@@ -272,27 +282,27 @@
           "n": 2,
           "heading": "9.2 THE CLASSROOM | Feynman Hall · Following Day",
           "word_start": 1039,
-          "word_end": 2464,
+          "word_end": 2412,
           "para_start": 26,
-          "para_end": 76,
+          "para_end": 75,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-09-scene-02.html"
         },
         {
           "n": 3,
           "heading": "9.3 THE MESSAGE AND THE CORRIDOR | Later That Day",
-          "word_start": 2465,
-          "word_end": 3367,
-          "para_start": 77,
-          "para_end": 120,
+          "word_start": 2413,
+          "word_end": 3315,
+          "para_start": 76,
+          "para_end": 119,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-09-scene-03.html"
         },
         {
           "n": 4,
           "heading": "9.4 RECOGNITION (CODA) | Arts Quad · Late Afternoon",
-          "word_start": 3368,
-          "word_end": 3583,
-          "para_start": 121,
-          "para_end": 126,
+          "word_start": 3316,
+          "word_end": 3531,
+          "para_start": 120,
+          "para_end": 125,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-09-scene-04.html"
         }
       ]
@@ -1073,7 +1083,7 @@
       "scenes": [
         {
           "n": 1,
-          "heading": "22.1 · The Apartment · November 30, 2026, 3:48 AM EST",
+          "heading": "22.1 · November 30, 2026, 3:48 AM EST",
           "word_start": 1,
           "word_end": 1450,
           "para_start": 1,
@@ -1120,20 +1130,56 @@
       "label": "Chapter 24",
       "title": "The Final Decision",
       "subtitle": "",
-      "word_count": 384,
-      "paragraph_count": 18,
-      "scene_count": 1,
+      "word_count": 6193,
+      "paragraph_count": 427,
+      "scene_count": 5,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24.txt",
       "scenes": [
         {
           "n": 1,
-          "heading": "24.1 · The Ultimatum",
+          "heading": "24.1  The Ultimatum",
           "word_start": 1,
-          "word_end": 384,
+          "word_end": 387,
           "para_start": 1,
-          "para_end": 18,
+          "para_end": 19,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24-scene-01.html"
+        },
+        {
+          "n": 2,
+          "heading": "24.2  The Final Score",
+          "word_start": 388,
+          "word_end": 995,
+          "para_start": 20,
+          "para_end": 31,
+          "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24-scene-02.html"
+        },
+        {
+          "n": 3,
+          "heading": "24.3  The Catwalks",
+          "word_start": 996,
+          "word_end": 4295,
+          "para_start": 32,
+          "para_end": 157,
+          "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24-scene-03.html"
+        },
+        {
+          "n": 4,
+          "heading": "24.4  Disappearance",
+          "word_start": 4296,
+          "word_end": 4797,
+          "para_start": 158,
+          "para_end": 166,
+          "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24-scene-04.html"
+        },
+        {
+          "n": 5,
+          "heading": "24.5  The Call",
+          "word_start": 4798,
+          "word_end": 6193,
+          "para_start": 167,
+          "para_end": 427,
+          "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-24-scene-05.html"
         }
       ]
     },
@@ -1342,7 +1388,7 @@
   "source": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
     "git_ref": "main",
-    "commit": "439eab5f63b19195e14e2dcfaadb0782f1ecb8b6"
+    "commit": "a0d1a5481420da984f83675e25c9524d8d01b862"
   },
   "leadingEdge": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json"
 }

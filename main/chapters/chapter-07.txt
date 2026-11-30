@@ -7,13 +7,13 @@ Title:           Alteration Finds
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      4,104
-Paragraph Count: 247
+Word Count:      4,088
+Paragraph Count: 245
 Scene Count:     3
 
 Scene 1: 7.1 THE INSTRUMENT SHOP | Buffalo, NY · Present Day  --  Words 1–1,423  |  Paragraphs 1–56  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07-scene-01.html
 Scene 2: 7.2   THE WORKSHOP   |   Buffalo, NY  --  Words 1,424–1,932  |  Paragraphs 57–89  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07-scene-02.html
-Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 1,933–4,104  |  Paragraphs 90–247  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07-scene-03.html
+Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 1,933–4,088  |  Paragraphs 90–245  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-07-scene-03.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -504,10 +504,6 @@ The line clicked quiet.
 David sat motionless on the edge of the bed, the repair slip in one hand, the cooling phone in the other. The melody moved through him again, wandering, unresolved, never arriving where it seemed destined to land. He had fallen asleep to it a thousand times without ever asking where it came from.
 
 The cello lay open at the foot of the bed.
-
-Something had moved from atmosphere into fact.
-
-And fact, however partial, carried its own narcotic authority.
 
 He lay back slowly, the slip resting against his chest. The vent continued breathing overhead. Somewhere beyond the sealed hotel glass a snowplow dragged metal against pavement.
 

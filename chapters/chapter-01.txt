@@ -7,11 +7,11 @@ Title:           The Ivy League
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      3,009
-Paragraph Count: 121
+Word Count:      3,010
+Paragraph Count: 126
 Scene Count:     1
 
-Scene 1: 1.1  --  Words 1–3,009  |  Paragraphs 1–121  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-01-scene-01.html
+Scene 1: 1.1  --  Words 1–3,010  |  Paragraphs 1–126  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-01-scene-01.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -46,7 +46,7 @@ Upstairs, he undressed the book from its sweater, tucked it into the palm of his
 
 Laughter.
 
-Of course, voices from the street below reached the apartment all day, rising with traffic and the hourly migrations of students, but this sound refused to settle among them. It lingered, turning David’s attention toward the balcony, so that before he quite realized why, he was crossing the grated bridge, his right hand tracing the railing, catching each vertical support until there were no more and his fingers found the balcony door knob instead.
+Of course, voices from the street below reached the apartment all day, rising with traffic and the hourly migrations of students, but this sound refused to settle among them. It lingered, turning David’s attention toward the balcony, so that before he quite realized why, he was crossing the grated bridge, his right hand tracing the railing, catching each vertical support until there were no more and his fingers found the balcony doorknob instead.
 
 Cold met him at once, sharp with shale and frostbitten pine from the gorge below. Morning had broken beneath a pale winter sky as the sun crested East Hill, laying long indigo shadows across the roofs.
 
@@ -62,7 +62,17 @@ David opened the volume mid-spine, tilting it toward the light. As he did, his c
 
 The watch had belonged to Elliot first, then Arthur, the narrow band carrying decades from grandfather to father, and now to son. Two weeks ago, beneath the fluorescent lights of the morgue, David had watched as an orderly unfastened the watch clasp and removed it from his father Arthur’s wrist, handing it across the counter as some sort of grotesque consolation prize.
 
-“Sir?” the orderly had said once again. “Mr. Lang, sir?” David hadn’t moved or heard a thing, entranced by the lingering image of the pale ring of protected skin revealed as the watch had been removed. He could feel his brain rushing to define meaning, import, usefulness. It made his mouth dry and, he had often noted, his heart cold. “David, honey.” His mother Cassie’s voice snapped him back. “What? I’m sorry.” “Your watch, sir,” the orderly said again and pressed the timepiece gently into David’s now sweaty, nervous palm. In that numb hour, he had buckled the strap onto his own wrist, signed the release forms, and driven his mother home to an empty house. Another glare of sunlight against the diamonds and glass served to end the memory drift as quickly as it had begun. This was going to be a much more difficult proposition, the return to students and lecture halls; yes, a different climb entirely if he couldn’t keep his mind’s eye out of the morgue. He checked the watch face.
+“Sir?” the orderly had said once again. “Mr. Lang, sir?”
+
+David hadn’t moved or heard a thing, entranced by the lingering image of the pale ring of protected skin revealed as the watch had been removed. He could feel his brain rushing to define meaning, import, usefulness. It made his mouth dry and, he had often noted, his heart cold.
+
+“David, honey.” His mother Cassie’s voice snapped him back.
+
+“What? I’m sorry.”
+
+“Your watch, sir,” the orderly said again and pressed the timepiece gently into David’s now sweaty, nervous palm. In that numb hour, he had buckled the strap onto his own wrist, signed the release forms, and driven his mother home to an empty house.
+
+Another glare of sunlight against the diamonds and glass served to end the memory drift as quickly as it had begun. This was going to be a much more difficult proposition, the return to students and lecture halls; yes, a different climb entirely if he couldn’t keep his mind’s eye out of the morgue. He checked the watch face.
 
 8:05 a.m.
 
@@ -70,7 +80,7 @@ Wait. 8:05 a.m.?
 
 He stared at the old face. Great, broken already. He reached into his pocket to check the phone. But there too, it was 8:05 a.m.
 
-But it had been 7:30 when he climbed the stairs. David was sure of it. Period. No question. And the stairs, the book, the boy in the red hat and the saving of the mitten kingdom; all of it could not have occupied more than three minutes. Yet somehow, he'd gone from thirty minutes early to five minutes late in three minutes flat.
+No. Not possible. It had been 7:30 when he climbed the stairs. David was sure of it. Period. No question. And the stairs, the book, the boy in the red hat and the saving of the mitten kingdom; all of it could not have occupied more than three minutes. Yet somehow, he'd gone from thirty minutes early to five minutes late in three minutes flat.
 
 He crossed back to the railing. What he saw stopped his breath. The grass below was empty. No family. No mitten kingdom. No red hat. He scanned the treeline: empty too, until, at the farthest fringe of the branches, at least a quarter mile down the treeline, a speck of red bobbed between two trunks and then vanished. When he looked back toward the campus, suddenly students were everywhere, choking the paths where moments ago there were none. And there, already beyond the southern gate, already climbing the lower rise without him, was his own morning gaggle.
 
