@@ -7,15 +7,15 @@ Title:           EXERCISE
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      5,669
-Paragraph Count: 262
+Word Count:      5,678
+Paragraph Count: 261
 Scene Count:     5
 
 Scene 1: 11.1 THE HOUSE ON THE HILL  --  Words 1–845  |  Paragraphs 1–44  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-01.html
 Scene 2: 11.2 Walk A | for Roger, coffee, scone, and Mom  --  Words 846–1,297  |  Paragraphs 45–69  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-02.html
-Scene 3: 11.3 The Assessment  --  Words 1,298–2,528  |  Paragraphs 70–119  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-03.html
-Scene 4: 11.4 Walk B | for David, Roger and East Hill incline  --  Words 2,529–3,213  |  Paragraphs 120–161  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-04.html
-Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,214–5,669  |  Paragraphs 162–262  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-05.html
+Scene 3: 11.3 The Assessment  --  Words 1,298–2,529  |  Paragraphs 70–118  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-03.html
+Scene 4: 11.4 Walk B | for David, Roger and East Hill incline  --  Words 2,530–3,222  |  Paragraphs 119–160  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-04.html
+Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,223–5,678  |  Paragraphs 161–261  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-05.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -221,7 +221,7 @@ Roger turned from the window, studying David’s face with the same careful asse
 
 “We have forty minutes,” he said. “Take your time.”
 
-David stood slowly, testing his balance within the wrap’s constraint. The pain had boundaries now, sharp, corrugated fences along his left flank, but boundaries nonetheless. With gingerly choreographed patience, he worked his arms into the heavy wool coat, moving like a marionette strung with cheap twine. Linn gathered the discarded wrappers, the blood-speckled gauze, and the little yellow tear-packets of antiseptic wipes, packing them into his canvas kit with the practiced efficiency of a man who had spent decades cleaning up after rehearsals.
+David stood slowly, testing his balance within the wrap’s constraint. The pain had boundaries now, sharp, corrugated fences along his left flank, but boundaries nonetheless. With gingerly choreographed patience, he worked his arms into the heavy wool coat, moving like a marionette strung with cheap twine. Roger gathered the discarded wrappers, the blood-speckled gauze, and the little yellow tear-packets of antiseptic wipes, packing them into his canvas kit with the practiced efficiency of a man who had spent decades cleaning up after rehearsals.
 
 They were bundled, ready to leave. David looped the strap of his battered leather shoulder bag—laptop and notebook securely tucked inside—over his good right shoulder.
 
@@ -233,11 +233,9 @@ The arm froze an inch above the nylon handle. The arithmetic of levering that ma
 
 David didn't move. He stood staring at the handle.
 
-Linn stopped buttoning his coat. He looked at David’s locked stance, looked at the monolith on the sofa, then looked back at David. Not a syllable passed between them; the sheer absurdity of the proposition hung in the quiet loft.
+Roger stopped buttoning his coat. He looked at David’s locked stance, looked at the monolith on the sofa, then looked back at David. Not a syllable passed between them; the sheer absurdity of the proposition hung in the quiet loft.
 
-A slow dread crept across Linn’s features.
-
-“No,” Linn whispered.
+A slow dread crept across Roger’s features as he whispered, “No.”
 
 “Rog,” David said softly.
 
@@ -245,13 +243,13 @@ A slow dread crept across Linn’s features.
 
 “Look at me, Roger. If I lift that handle, my lung will puncture my spleen.”
 
-Linn closed his eyes, his mouth tightening into a thin line of collegiate martyrdom. Without another word, he unshouldered his own violin case—a narrow, featherweight dart of black composite. He stepped forward and shoved the handle into David’s midsection.
+Roger closed his eyes, his mouth tightening into a thin line of collegiate martyrdom. Without another word, he unshouldered his own violin case—a narrow, featherweight dart of black composite. He stepped forward and shoved the handle into David’s midsection.
 
 David caught it. It weighed nothing. An empty cigar box.
 
-Linn moved past him to the sofa, bent his knees, took the cello case by the central handle, and hoisted. A muffled grunt escaped his throat as the dead weight dragged his shoulder down six inches.
+Roger moved past him to the sofa, bent his knees, took the cello case by the central handle, and hoisted. A muffled grunt escaped his throat as the dead weight dragged his shoulder down six inches.
 
-“Sweet mother of God,” Linn hissed.
+“Sweet mother of God,” he hissed.
 
 “Lift with your legs, maestro,” David said.
 
@@ -272,17 +270,17 @@ David looked down at the slender case dangling from his fingers. He gave it an e
 
 “Jesus, Rog. Is there anything in this?”
 
-“About four hundred grand,” Linn wheezed, wrestling the monolith past the curb.
+“About four hundred grand,” Roger wheezed, wrestling the monolith past the curb.
 
 “No, seriously.”
 
-“I’m serious.”
+“Oh I’m fuckin’ serious.”
 
 David gave the case another jaunty little swing. It moved through the sub-zero air with the effortless buoyancy of a baguette. “You could carry this thing in your teeth.”
 
-“Don’t.”
+“Yeah, but… let’s not. I mean, don’t.”
 
-“I’ve been hauling a goddamn refrigerator around for forty years, and you’ve been walking to work with a lunchbox.”
+“I’ve been hauling a goddamn refrigerator around for forty years, while you’ve been walking to work with a lunchbox.”
 
 “Careful with the Strad, Dave.”
 
