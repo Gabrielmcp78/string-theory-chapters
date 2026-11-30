@@ -7,13 +7,13 @@ Title:           Alteration Finds
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      4,267
+Word Count:      4,276
 Paragraph Count: 249
 Scene Count:     3
 
-Scene 1: 7.1 THE INSTRUMENT SHOP | Buffalo, NY · Present Day  --  Words 1–1,602  |  Paragraphs 1–60  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-01.html
-Scene 2: 7.2   THE WORKSHOP   |   Buffalo, NY  --  Words 1,603–2,111  |  Paragraphs 61–93  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-02.html
-Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 2,112–4,267  |  Paragraphs 94–249  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-03.html
+Scene 1: 7.1 THE INSTRUMENT SHOP | Buffalo, NY · Present Day  --  Words 1–1,611  |  Paragraphs 1–60  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-01.html
+Scene 2: 7.2   THE WORKSHOP   |   Buffalo, NY  --  Words 1,612–2,120  |  Paragraphs 61–93  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-02.html
+Scene 3: 7.3   THE HOTEL ROOM   |   Buffalo, NY  --  Words 2,121–4,276  |  Paragraphs 94–249  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-07-scene-03.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -27,9 +27,9 @@ Ahead, the enormous illuminated marquee of Shea's Theatre blazed through the fog
 
 Wonderful little string shop somewhere in Buffalo.
 
-He wandered another few blocks, inspecting the occasional lighted window, but the businesses grew fewer as he moved away from the theater. A florist was closing for the evening. Beyond it, a travel agency stood boarded up, its faded advertisements promising Mediterranean sunshine and seniors caravans to Branson. The next intersection offered little more, and after another five minutes David began to suspect that Roger's wonderful little shop had gone the way of so many wonderful little shops.
+He wandered another few blocks, inspecting the occasional lighted window, but the businesses grew fewer as he moved away from the theater. A florist was closing for the evening. Beyond it, a travel agency stood boarded up, its faded advertisements promising Mediterranean sunshine and seniors caravans to Branson. The next intersection offered little more, and after another five minutes, David began to suspect that Roger's wonderful little shop had gone the way of so many other wonderful little shops.
 
-He turned back toward the theater, now reduced to a distant amber blur, and for a moment he felt like his grandfather was stretching his arms around him. Like if he looked in a mirror, Elliot would wave back at him. He smiled and walked on.
+He hated how easily nestalgia clung to him. He turned back toward the theater, now reduced to a distant amber blur, and for a moment he felt like his grandfather was stretching his arms around him. Like if he looked in a mirror, Elliot would wave back at him. He smiled and walked on.
 
 The side streets were deserted, storefronts shuttered, and not a soul appeared in any direction. Had there been anyone about, he might have had reason to keep his guard up, the surrounding neighborhood having clearly seen better, cleaner days. But the complete absence of another human being seemed almost a safeguard in itself. The only evidence of life came from an owl calling somewhere down a narrow side street, well beyond the reach of the nearest lamp.
 
