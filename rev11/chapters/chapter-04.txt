@@ -9,9 +9,10 @@ Subtitle:        Andante con distanza
 CHAPTER MANIFEST
 ----------------------------------------
 Word Count:      2,750
-Paragraph Count: 104
-Scene Count:     0
+Paragraph Count: 102
+Scene Count:     1
 
+Scene 1: 4.1  --  Words 1–2,750  |  Paragraphs 1–102  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-04-scene-01.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -70,11 +71,7 @@ Then the beating narrowed as the quartet became one thing. A few more fleeting b
 
 A shift of chairs, a tilt of heads, four musicians drawing a common breath until finally, Prokofiev arrived.
 
-SERGEI PROKOFIEV String Quartet No. 2, “Kabardinian,” Op. 92
-
-I. Allegro sostenuto
-
-Resonance preceded sound. David felt the cello’s body stir against his sternum before bow touched string. Then came the opening chord: a striking bitonal clash, F bass under B-flat major, a poly-chordal figure that wanted blood, full of mountain air and mythic keening, the visceral strain of folk dance and night terror.
+SERGEI PROKOFIEV String Quartet No. 2, “Kabardinian,” Op. 92 I. Allegro sostenuto Resonance preceded sound. David felt the cello’s body stir against his sternum before bow touched string. Then came the opening chord: a striking bitonal clash, F bass under B-flat major, a poly-chordal figure that wanted blood, full of mountain air and mythic keening, the visceral strain of folk dance and night terror.
 
 In the first measures Roger carried the foreground. His opening gesture repeated, spilling into triplet subdivisions, a line sharpening itself in real time. David, with Catherine, was the ground beneath: sustained bass, weighted chords, the dark earth from which Roger’s melody rose. He listened outward.
 
