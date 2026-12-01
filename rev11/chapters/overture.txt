@@ -3,14 +3,15 @@ STRING THEORY
 By Gabriel McPherson
 ========================================================================
 Chapter Label:   Overture
-Title:           Prologue
+Title:           Overture
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
 Word Count:      50
 Paragraph Count: 2
-Scene Count:     0
+Scene Count:     1
 
+Scene 1: 0.1  --  Words 1–50  |  Paragraphs 1–2  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/overture-scene-01.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
