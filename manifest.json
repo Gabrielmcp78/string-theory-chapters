@@ -13,20 +13,10 @@
       "subtitle": "",
       "word_count": 50,
       "paragraph_count": 2,
-      "scene_count": 1,
+      "scene_count": 0,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/overture.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/overture.txt",
-      "scenes": [
-        {
-          "n": 1,
-          "heading": "0.1",
-          "word_start": 1,
-          "word_end": 50,
-          "para_start": 1,
-          "para_end": 2,
-          "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/overture-scene-01.html"
-        }
-      ]
+      "scenes": []
     },
     {
       "num": 1,
@@ -248,7 +238,7 @@
       "scenes": [
         {
           "n": 1,
-          "heading": "8.1 · May 24, 2005 · Boston, Massachusetts",
+          "heading": "8.1 · Left Hooks · May 24, 2005 · Boston, Massachusetts",
           "word_start": 1,
           "word_end": 1862,
           "para_start": 1,
@@ -1083,7 +1073,7 @@
       "scenes": [
         {
           "n": 1,
-          "heading": "22.1 · November 30, 2026, 3:48 AM EST",
+          "heading": "22.1 · The Apartment · November 30, 2026, 3:48 AM EST",
           "word_start": 1,
           "word_end": 1450,
           "para_start": 1,
@@ -1391,7 +1381,7 @@
     "desk_applied": true,
     "scenes_applied": 5,
     "files_changed_by_desk": 4,
-    "scenes_blocked": 2,
+    "scenes_blocked": 3,
     "desk_last_edit": "2026-12-01T05:47:19.856990+00:00",
     "note": ""
   },

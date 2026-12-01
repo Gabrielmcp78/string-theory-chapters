@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-01T08:17:58+00:00",
+  "built_at": "2026-12-01T12:18:25+00:00",
   "source_router_entry": "string_theories_sot",
   "leading_edge": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/",
@@ -7,7 +7,7 @@
     "desk_applied": true,
     "scenes_applied": 5,
     "files_changed_by_desk": 4,
-    "scenes_blocked": 2,
+    "scenes_blocked": 3,
     "desk_last_edit": "2026-12-01T05:47:19.856990+00:00",
     "note": ""
   },
