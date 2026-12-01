@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-12-01",
-  "total_words": 124741,
+  "total_words": 124746,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/manifest.json",
   "chapters": [
     {
@@ -24,7 +24,7 @@
       "label": "Chapter 1",
       "title": "The Ivy League",
       "subtitle": "",
-      "word_count": 3010,
+      "word_count": 3009,
       "paragraph_count": 126,
       "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-01.html",
@@ -34,7 +34,7 @@
           "n": 1,
           "heading": "1.1",
           "word_start": 1,
-          "word_end": 3010,
+          "word_end": 3009,
           "para_start": 1,
           "para_end": 126,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-01-scene-01.html"
@@ -856,7 +856,7 @@
       "label": "Chapter 18",
       "title": "Fractional Currency",
       "subtitle": "",
-      "word_count": 3801,
+      "word_count": 3804,
       "paragraph_count": 162,
       "scene_count": 5,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-18.html",
@@ -884,7 +884,7 @@
           "n": 3,
           "heading": "18.3  Sundays",
           "word_start": 1076,
-          "word_end": 1553,
+          "word_end": 1556,
           "para_start": 47,
           "para_end": 82,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-18-scene-03.html"
@@ -892,8 +892,8 @@
         {
           "n": 4,
           "heading": "18.4  A Preference for Precision",
-          "word_start": 1554,
-          "word_end": 2077,
+          "word_start": 1557,
+          "word_end": 2080,
           "para_start": 83,
           "para_end": 97,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-18-scene-04.html"
@@ -901,8 +901,8 @@
         {
           "n": 5,
           "heading": "18.5  The Conduction",
-          "word_start": 2078,
-          "word_end": 3801,
+          "word_start": 2081,
+          "word_end": 3804,
           "para_start": 98,
           "para_end": 162,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-18-scene-05.html"
@@ -915,7 +915,7 @@
       "label": "Chapter 19",
       "title": "The Symmetry of Violence",
       "subtitle": "",
-      "word_count": 3524,
+      "word_count": 3527,
       "paragraph_count": 103,
       "scene_count": 4,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19.html",
@@ -925,7 +925,7 @@
           "n": 1,
           "heading": "19.1  The SARABANDE",
           "word_start": 14,
-          "word_end": 704,
+          "word_end": 707,
           "para_start": 2,
           "para_end": 14,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-01.html"
@@ -933,8 +933,8 @@
         {
           "n": 2,
           "heading": "19.2  The Grid",
-          "word_start": 705,
-          "word_end": 1347,
+          "word_start": 708,
+          "word_end": 1350,
           "para_start": 15,
           "para_end": 30,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-02.html"
@@ -942,8 +942,8 @@
         {
           "n": 3,
           "heading": "19.3  Invitations of Ill",
-          "word_start": 1348,
-          "word_end": 2001,
+          "word_start": 1351,
+          "word_end": 2004,
           "para_start": 31,
           "para_end": 43,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-03.html"
@@ -951,8 +951,8 @@
         {
           "n": 4,
           "heading": "19.4  The Reckoning",
-          "word_start": 2002,
-          "word_end": 3524,
+          "word_start": 2005,
+          "word_end": 3527,
           "para_start": 44,
           "para_end": 103,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-04.html"
@@ -1378,7 +1378,7 @@
   "source": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
     "git_ref": "main",
-    "commit": "ab4aaee53afd7a97ac8c7183fe6541eccde808cb"
+    "commit": "0f97e0c284e5330bae4c7348a5e1d74f0b2acf1e"
   },
   "leadingEdge": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json"
 }

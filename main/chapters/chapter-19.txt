@@ -7,14 +7,14 @@ Title:           The Symmetry of Violence
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      3,524
+Word Count:      3,527
 Paragraph Count: 103
 Scene Count:     4
 
-Scene 1: 19.1  The SARABANDE  --  Words 14–704  |  Paragraphs 2–14  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-01.html
-Scene 2: 19.2  The Grid  --  Words 705–1,347  |  Paragraphs 15–30  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-02.html
-Scene 3: 19.3  Invitations of Ill  --  Words 1,348–2,001  |  Paragraphs 31–43  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-03.html
-Scene 4: 19.4  The Reckoning  --  Words 2,002–3,524  |  Paragraphs 44–103  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-04.html
+Scene 1: 19.1  The SARABANDE  --  Words 14–707  |  Paragraphs 2–14  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-01.html
+Scene 2: 19.2  The Grid  --  Words 708–1,350  |  Paragraphs 15–30  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-02.html
+Scene 3: 19.3  Invitations of Ill  --  Words 1,351–2,004  |  Paragraphs 31–43  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-03.html
+Scene 4: 19.4  The Reckoning  --  Words 2,005–3,527  |  Paragraphs 44–103  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-19-scene-04.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -24,7 +24,7 @@ Johann Sebastian Bach Cello Suite No. 1 in G Major BWV 1007, Sarabande
 
 19.1  The SARABANDE
 
-The opening chord settled into the room with harmonic gravity, an expansive tenth so stark and resonant that the space surrounding the instrument seemed to melt towards the source. David’s eyes closed, obeying the pull of that interval. The Sarabande stood and it breathed, and inside its hollow architecture he found space, the kind of space denied him for years.
+At 7:20 p.m., the opening chord settled into the room with harmonic gravity, an expansive tenth so stark and resonant that the space surrounding the instrument seemed to melt towards the source. David’s eyes closed, obeying the pull of that interval. The Sarabande stood and it breathed, and inside its hollow architecture he found space, the kind of space denied him for years.
 
 The geometry learned at nine years old rose in his hands, steady and familiar. His father’s hand was there too, bringing with it a sense of pipe tobacco, warmth, the weight of a body that had not yet learned it could leave.
 
