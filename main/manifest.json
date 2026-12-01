@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-12-01",
-  "total_words": 124727,
+  "total_words": 124741,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/manifest.json",
   "chapters": [
     {
@@ -47,8 +47,8 @@
       "label": "Chapter 2",
       "title": "The Lecture",
       "subtitle": "",
-      "word_count": 5534,
-      "paragraph_count": 259,
+      "word_count": 5536,
+      "paragraph_count": 261,
       "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-02.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-02.txt",
@@ -57,9 +57,9 @@
           "n": 1,
           "heading": "2.1",
           "word_start": 1,
-          "word_end": 5534,
+          "word_end": 5536,
           "para_start": 1,
-          "para_end": 259,
+          "para_end": 261,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-02-scene-01.html"
         }
       ]
@@ -389,8 +389,8 @@
       "label": "Chapter 11",
       "title": "EXERCISE",
       "subtitle": "",
-      "word_count": 5666,
-      "paragraph_count": 262,
+      "word_count": 5678,
+      "paragraph_count": 261,
       "scene_count": 5,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-11.html",
       "text_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-11.txt",
@@ -417,27 +417,27 @@
           "n": 3,
           "heading": "11.3 The Assessment",
           "word_start": 1298,
-          "word_end": 2525,
+          "word_end": 2529,
           "para_start": 70,
-          "para_end": 119,
+          "para_end": 118,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-11-scene-03.html"
         },
         {
           "n": 4,
           "heading": "11.4 Walk B | for David, Roger and East Hill incline",
-          "word_start": 2526,
-          "word_end": 3210,
-          "para_start": 120,
-          "para_end": 161,
+          "word_start": 2530,
+          "word_end": 3222,
+          "para_start": 119,
+          "para_end": 160,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-11-scene-04.html"
         },
         {
           "n": 5,
           "heading": "11.5 The Chapel Rehearsal",
-          "word_start": 3211,
-          "word_end": 5666,
-          "para_start": 162,
-          "para_end": 262,
+          "word_start": 3223,
+          "word_end": 5678,
+          "para_start": 161,
+          "para_end": 261,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-11-scene-05.html"
         }
       ]
@@ -1378,7 +1378,7 @@
   "source": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
     "git_ref": "main",
-    "commit": "4a62781b876fca92cefe84ac339e65f89c54a1f2"
+    "commit": "ab4aaee53afd7a97ac8c7183fe6541eccde808cb"
   },
   "leadingEdge": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json"
 }
