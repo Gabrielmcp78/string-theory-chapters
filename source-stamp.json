@@ -1,15 +1,15 @@
 {
-  "built_at": "2026-12-02T04:57:54+00:00",
+  "built_at": "2026-12-02T05:23:05+00:00",
   "source_router_entry": "string_theories_sot",
   "leading_edge": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/",
     "source": "working tree + Literary Studio desk",
-    "desk_applied": true,
-    "scenes_applied": 6,
-    "files_changed_by_desk": 6,
-    "scenes_blocked": 3,
+    "desk_applied": false,
+    "scenes_applied": 0,
+    "files_changed_by_desk": 0,
+    "scenes_blocked": 0,
     "desk_last_edit": "2026-12-02T03:11:35.223474+00:00",
-    "note": ""
+    "note": "the desk overlay failed (SyntaxError: invalid syntax (studio_db.py, line 2770)); the leading edge is the source working tree only."
   },
   "committed_main": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
