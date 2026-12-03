@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-12-03",
-  "total_words": 124809,
+  "total_words": 124805,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json",
   "chapters": [
     {
@@ -47,7 +47,7 @@
       "label": "Chapter 2",
       "title": "The Lecture",
       "subtitle": "",
-      "word_count": 5535,
+      "word_count": 5531,
       "paragraph_count": 260,
       "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-02.html",
@@ -57,7 +57,7 @@
           "n": 1,
           "heading": "2.1",
           "word_start": 1,
-          "word_end": 5535,
+          "word_end": 5531,
           "para_start": 1,
           "para_end": 260,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-02-scene-01.html"
