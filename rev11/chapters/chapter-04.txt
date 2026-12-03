@@ -4,19 +4,19 @@ By Gabriel McPherson
 ========================================================================
 Chapter Label:   Chapter 4
 Title:           The Rehearsal
+Subtitle:        Andante con distanza
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
 Word Count:      2,750
-Paragraph Count: 102
-Scene Count:     1
+Paragraph Count: 104
+Scene Count:     0
 
-Scene 1: 4.1  --  Words 1–2,750  |  Paragraphs 1–102  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-04-scene-01.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
 
-The Music School’s residence on East Hill had never resolved into a single, settled idea. It was a slow-growing organism that had learned its shape by necessity, by habit, by the pressure of young lives needing rooms in which to fail and begin again. The original 1907 Elizabethan-style chapel sat at its center, a masonry heart, cool and enduring, around which the future had gathered over decades, addition by addition, corridor by corridor, until the whole became less a plan than a history you could walk through.​
+The Music School’s residence on East Hill had never resolved into a single, settled idea. It was a slow-growing organism that had learned its shape by necessity, by habit, by the pressure of young lives needing rooms in which to fail and begin again. The original 1907 Elizabethan-style chapel sat at its center, a masonry heart, cool and enduring, around which the future had gathered over decades, addition by addition, corridor by corridor, until the whole became less a plan than a history you could walk through.
 
 By the seventies, the place had been reborn as “living architecture,” and the phrase, for once, did not feel like a lie. Engineers carved deep into the glacial hillside to find something solid enough to trust, then lifted the newer structures up and out, rising just over sixty-eight feet above the slope, sheltering an arched amphitheater beneath a spanning canopy of old-forest timber. Overhead, a lattice of loft offices and narrow bridges looked down on the rehearsal spaces like catwalks. Above the musicians hung acoustic clouds: pale suspended planes, stitched with seams that never fully closed, so that sound did not merely bounce and die but wandered upward through the gaps into rafters and the chapel attic: a stray oboe line, a cello’s open string, the soft bruise of timpani, a flute’s thin bright thread—things that should have dissipated but did not, hanging in the dark like prayers that had spoken once and refused now to be unspoken.
 
@@ -70,7 +70,11 @@ Then the beating narrowed as the quartet became one thing. A few more fleeting b
 
 A shift of chairs, a tilt of heads, four musicians drawing a common breath until finally, Prokofiev arrived.
 
-SERGEI PROKOFIEV String Quartet No. 2, “Kabardinian,” Op. 92 I. Allegro sostenuto Resonance preceded sound. David felt the cello’s body stir against his sternum before bow touched string. Then came the opening chord: a striking bitonal clash, F bass under B-flat major, a poly-chordal figure that wanted blood, full of mountain air and mythic keening, the visceral strain of folk dance and night terror.
+SERGEI PROKOFIEV String Quartet No. 2, “Kabardinian,” Op. 92
+
+I. Allegro sostenuto
+
+Resonance preceded sound. David felt the cello’s body stir against his sternum before bow touched string. Then came the opening chord: a striking bitonal clash, F bass under B-flat major, a poly-chordal figure that wanted blood, full of mountain air and mythic keening, the visceral strain of folk dance and night terror.
 
 In the first measures Roger carried the foreground. His opening gesture repeated, spilling into triplet subdivisions, a line sharpening itself in real time. David, with Catherine, was the ground beneath: sustained bass, weighted chords, the dark earth from which Roger’s melody rose. He listened outward.
 
