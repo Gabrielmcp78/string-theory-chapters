@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-12-03",
-  "total_words": 124816,
+  "total_words": 124809,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json",
   "chapters": [
     {
@@ -24,7 +24,7 @@
       "label": "Chapter 1",
       "title": "The Ivy League",
       "subtitle": "",
-      "word_count": 3080,
+      "word_count": 3073,
       "paragraph_count": 127,
       "scene_count": 1,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-01.html",
@@ -34,7 +34,7 @@
           "n": 1,
           "heading": "1.1",
           "word_start": 1,
-          "word_end": 3080,
+          "word_end": 3073,
           "para_start": 1,
           "para_end": 127,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-01-scene-01.html"
@@ -1382,7 +1382,7 @@
     "scenes_applied": 6,
     "files_changed_by_desk": 6,
     "scenes_blocked": 3,
-    "desk_last_edit": "2026-12-03T11:48:46.007969+00:00",
+    "desk_last_edit": "2026-12-03T11:50:18.446472+00:00",
     "note": ""
   },
   "committedMain": "https://gabrielmcp78.github.io/string-theory-chapters/main/manifest.json"
