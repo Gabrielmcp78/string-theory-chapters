@@ -7,15 +7,15 @@ Title:           EXERCISE
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      5,672
-Paragraph Count: 264
+Word Count:      5,678
+Paragraph Count: 261
 Scene Count:     5
 
-Scene 1: 11.1 THE HOUSE ON THE HILL  --  Words 1–845  |  Paragraphs 1–45  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-11-scene-01.html
-Scene 2: 11.2 Walk A | for Roger, coffee, scone, and Mom  --  Words 846–1,297  |  Paragraphs 46–70  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-11-scene-02.html
-Scene 3: 11.3 The Assessment  --  Words 1,298–2,525  |  Paragraphs 71–120  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-11-scene-03.html
-Scene 4: 11.4 Walk B | for David, Roger and East Hill incline  --  Words 2,526–3,210  |  Paragraphs 121–162  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-11-scene-04.html
-Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,211–5,672  |  Paragraphs 163–264  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-11-scene-05.html
+Scene 1: 11.1 THE HOUSE ON THE HILL  --  Words 1–845  |  Paragraphs 1–44  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-01.html
+Scene 2: 11.2 Walk A | for Roger, coffee, scone, and Mom  --  Words 846–1,297  |  Paragraphs 45–69  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-02.html
+Scene 3: 11.3 The Assessment  --  Words 1,298–2,529  |  Paragraphs 70–118  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-03.html
+Scene 4: 11.4 Walk B | for David, Roger and East Hill incline  --  Words 2,530–3,222  |  Paragraphs 119–160  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-04.html
+Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,223–5,678  |  Paragraphs 161–261  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-11-scene-05.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -23,9 +23,7 @@ Scene 5: 11.5 The Chapel Rehearsal  --  Words 3,211–5,672  |  Paragraphs 163�
 
 11.1 THE HOUSE ON THE HILL
 
-Something had changed in the night.
-
-Celeste couldn’t name it. A misalignment, perhaps, as if the air had shifted half a degree north. Nothing visible announced itself, and like most things in her life, it would remain untrustworthy until caffeine had been applied.
+Something had changed in the night. Celeste couldn’t name it. A misalignment, perhaps, as if the air had shifted half a degree north. Nothing visible announced itself, and like most things in her life, it would remain untrustworthy until caffeine had been applied.
 
 In the shower, she stood beneath the spray, suds tracing slow paths down her temples. With her eyes squeezed shut against the warm water, she found she couldn’t remember if she had actually put the kettle on, or if the memory was just another intention left at the bedside like a shoe dropped at the door—proof of arrival without evidence of follow-through.
 
@@ -175,17 +173,17 @@ Footsteps in the hallway. A pause. The door, already ajar, swung inward with the
 
 “David?”
 
-Linn’s voice, carrying the question carefully, tested the space before he entered. When no response came, he stepped inside, closed the door behind him with the heel of his shoe, and moved down the hallway, balancing the cardboard coffee tray in one hand and hitching his violin case securely against his hip until he reached the opening into the main room.
+Roger’s voice, carrying the question carefully, tested the space before he entered. When no response came, he stepped inside, closed the door behind him with the heel of his shoe, and moved down the hallway, balancing the cardboard coffee tray in one hand and hitching his violin case securely against his hip until he reached the opening into the main room.
 
-David turned his head. The movement cost him as ribs protested, vision blurring at the edges. Linn stood to the side of the spiral staircase, the cardboard tray in hand, his expression cycling through recognition: the split lip, the swollen eye, the way David held his left side, the door that hadn’t been locked.
+David turned his head. The movement cost him as ribs protested, vision blurring at the edges. Roger stood to the side of the spiral staircase, the cardboard tray in hand, his expression cycling through recognition: the split lip, the swollen eye, the way David held his left side, the door that hadn’t been locked.
 
-The coffee tray and scone went to the desk without comment. Linn unslung his violin case and canvas tote, setting them beside David’s papers. He crossed the room with quiet purpose, his gaze already taking inventory of the damage.
+The coffee tray and scone went to the desk without comment. Roger unslung his violin case and canvas tote, setting them beside David’s papers. He crossed the room with quiet purpose, his gaze already taking inventory of the damage.
 
-“Sit up for me,” Linn said.
+“Sit up for me,” Roger said.
 
-Linn’s fingers went to David’s face first, tilting his chin toward the window’s light. He traced the orbital bone with quiet concentration, checking for fracture, then leaned in to inspect the split skin above David’s left eyebrow. The blood had dried into a stiff, jagged crust.
+His’s fingers went to David’s face first, tilting his friend's blood-crusted chin toward the window’s light. He traced the orbital bone with quiet concentration, checking for fracture, then leaned in to inspect the split skin above David’s left eyebrow. The blood had dried into a stiff, jagged crust.
 
-“Hold still,” Linn murmured.
+“Hold still,” Roger murmured.
 
 He reached into his canvas bag for the first-aid kit—an old tin kept in music department studios for blistered fingertips and chin-rest sores, now pressed into emergency service. He tore open an antiseptic wipe, cleaned the gash with firm, stinging strokes while David hissed through his teeth, and pulled three butterfly strips from the paper sleeve, drawing the edges of the split eyebrow together until the skin held.
 
@@ -193,41 +191,41 @@ He reached into his canvas bag for the first-aid kit—an old tin kept in music 
 
 “Left side. Two, maybe three.”
 
-Linn nodded, laying out gauze and elastic wrap on the coffee table.
+Roger nodded, laying out gauze and elastic wrap on the coffee table.
 
-“Shirt off,” Linn said.
+“Shirt off,” he said.
 
-David complied slowly, groaning as the flannel dragged over his shoulder. The bruising spread across his left flank in mottled shades of plum and sickly yellow. Linn winced, then set his jaw. He wound the elastic wrap around David’s torso—firm, overlapping passes anchored taut with surgical tape. It was an improvised splint, tight enough to support the thoracic wall when David moved, though Linn knew how little a wrap solved for cracked bone.
+David complied slowly, groaning as the flannel dragged over his shoulder. The bruising spread across his left flank in mottled shades of plum and sickly yellow. Roger winced, then set his jaw. He wound the elastic wrap around David’s torso—firm, overlapping passes anchored taut with surgical tape. It was an improvised splint, tight enough to support the thoracic wall when David moved, though Roger knew how little a wrap solved for cracked bone.
 
-When the binding was secure, Linn handed David a clean shirt from the back of a chair and helped him work his arms into the sleeves. Then he popped the lid off one of the paper cups and placed the warm coffee in David’s hand.
+When the binding was secure, He handed David a clean shirt from the back of a chair and helped him work his arms into the sleeves. Then he popped the lid off one of the paper cups and placed the warm coffee in David’s hand.
 
-“The door,” Linn said finally. “It was open.”
+“The door,” Roger said finally. “It was open.”
 
 “I know. That was me.”
 
-“And all this?” Linn gestured toward David’s blackened eye and wrapped flank.
+“And all this?” He gestured toward David’s blackened eye and wrapped flank.
 
 “On the street. I don’t know.”
 
 “You should see a doctor, Dave.”
 
-Linn waited, letting the silence settle. When David offered nothing more, Linn didn’t press.
+He waited, letting the silence settle. When David offered nothing more, Roger didn’t press.
 
 David took a swallow of the coffee. Bitter, lukewarm, gritty. Almost as terrible as Celeste’s French press. A half-smile caught at the corner of his mouth, but when he tried to laugh, his ribs seized in a sharp, breath-stealing spasm. He swallowed hard, letting the ache subside into a dull, manageable throb.
 
-Linn tried to forge a path. “We have rehearsal,” he said, not looking away from the window. “Obviously, you don’t have to play. You can sit. Listen.” A pause. “Or we can cancel.”
+Roger tried to forge a path. “We have rehearsal,” he said, not looking away from the window. “Obviously, you don’t have to play. You can sit. Listen.” A pause. “Or we can cancel.”
 
 “No.” The word came out rougher than intended. David cleared his throat, tried again. “No. I’ll come.”
 
-Linn turned from the window, studying David’s face with the same careful assessment he’d used for the injuries. Whatever he found there seemed to satisfy him. He picked up his own coffee.
+Roger turned from the window, studying David’s face with the same careful assessment he’d used for the injuries. Whatever he found there seemed to satisfy him. He picked up his own coffee.
 
-“We have forty minutes,” Linn said. “Take your time.”
+“We have forty minutes,” he said. “Take your time.”
 
-David stood slowly, testing his balance within the wrap’s constraint. The pain had boundaries now—sharp, corrugated fences along his left flank, but boundaries nonetheless. With gingerly choreographed patience, he worked his arms into the heavy wool coat, moving like a marionette strung with cheap twine. Linn gathered the discarded wrappers, the blood-speckled gauze, and the little yellow tear-packets of antiseptic wipes, packing them into his canvas kit with the practiced efficiency of a man who had spent decades cleaning up after rehearsals.
+David stood slowly, testing his balance within the wrap’s constraint. The pain had boundaries now, sharp, corrugated fences along his left flank, but boundaries nonetheless. With gingerly choreographed patience, he worked his arms into the heavy wool coat, moving like a marionette strung with cheap twine. Roger gathered the discarded wrappers, the blood-speckled gauze, and the little yellow tear-packets of antiseptic wipes, packing them into his canvas kit with the practiced efficiency of a man who had spent decades cleaning up after rehearsals.
 
 They were bundled, ready to leave. David looped the strap of his battered leather shoulder bag—laptop and notebook securely tucked inside—over his good right shoulder.
 
-David turned toward the back of the sofa, where his cello case leaned upright against the cushions—bulky, battered, and forty pounds of molded flight-casing that resembled an upright Victorian wardrobe. He took two steps toward it, squared his shoulders, and reached out his right hand.
+David turned toward the back of the sofa, where his cello case leaned upright against the cushions—bulky, battered, and thirty pounds of molded flight-casing that resembled an upright Victorian wardrobe. He took two steps toward it, squared his shoulders, and reached out his right hand.
 
 His body simply refused.
 
@@ -235,11 +233,9 @@ The arm froze an inch above the nylon handle. The arithmetic of levering that ma
 
 David didn't move. He stood staring at the handle.
 
-Linn stopped buttoning his coat. He looked at David’s locked stance, looked at the monolith on the sofa, then looked back at David. Not a syllable passed between them; the sheer absurdity of the proposition hung in the quiet loft.
+Roger stopped buttoning his coat. He looked at David’s locked stance, looked at the monolith on the sofa, then looked back at David. Not a syllable passed between them; the sheer absurdity of the proposition hung in the quiet loft.
 
-A slow dread crept across Linn’s features.
-
-“No,” Linn whispered.
+A slow dread crept across Roger’s features as he whispered, “No.”
 
 “Rog,” David said softly.
 
@@ -247,13 +243,13 @@ A slow dread crept across Linn’s features.
 
 “Look at me, Roger. If I lift that handle, my lung will puncture my spleen.”
 
-Linn closed his eyes, his mouth tightening into a thin line of collegiate martyrdom. Without another word, he unshouldered his own violin case—a narrow, featherweight dart of black composite. He stepped forward and shoved the handle into David’s midsection.
+Roger closed his eyes, his mouth tightening into a thin line of collegiate martyrdom. Without another word, he unshouldered his own violin case—a narrow, featherweight dart of black composite. He stepped forward and shoved the handle into David’s midsection.
 
 David caught it. It weighed nothing. An empty cigar box.
 
-Linn moved past him to the sofa, bent his knees, took the cello case by the central handle, and hoisted. A muffled grunt escaped his throat as the dead weight dragged his shoulder down six inches.
+Roger moved past him to the sofa, bent his knees, took the cello case by the central handle, and hoisted. A muffled grunt escaped his throat as the dead weight dragged his shoulder down six inches.
 
-“Sweet mother of God,” Linn hissed.
+“Sweet mother of God,” he hissed.
 
 “Lift with your legs, maestro,” David said.
 
@@ -274,17 +270,17 @@ David looked down at the slender case dangling from his fingers. He gave it an e
 
 “Jesus, Rog. Is there anything in this?”
 
-“About four hundred grand,” Linn wheezed, wrestling the monolith past the curb.
+“About four hundred grand,” Roger wheezed, wrestling the monolith past the curb.
 
 “No, seriously.”
 
-“I’m serious.”
+“Oh I’m fuckin’ serious.”
 
 David gave the case another jaunty little swing. It moved through the sub-zero air with the effortless buoyancy of a baguette. “You could carry this thing in your teeth.”
 
-“Don’t.”
+“Yeah, but… let’s not. I mean, don’t.”
 
-“I’ve been hauling a goddamn refrigerator around for forty years, and you’ve been walking to work with a lunchbox.”
+“I’ve been hauling a goddamn refrigerator around for forty years, while you’ve been walking to work with a lunchbox.”
 
 “Careful with the Strad, Dave.”
 
@@ -375,11 +371,9 @@ Her eyes tracked from his shoes to his taped brow, widening in sharp panic befor
 
 Catherine’s emery board froze in mid-air. “Oh, exquisite,” she murmured in a stage whisper. “Tell me, Roger, did the physics department finally attempt a coup?”
 
-“Just play, Catherine,” Celeste snapped, low and flat.
+“Just play, Catherine,” Celeste said low and flat.
 
 David set the violin case onto Roger's music stand before easing toward the choir stalls. Roger dragged David’s rehearsal chair deep into the acoustic shadow, angled away from the nave, and unlatched the cello case with rapid clicks.
-
-“Sit,” Roger barked softly. “Down. Don't talk. Don't bow to the public.”
 
 David lowered himself with a whistling hiss of air through his teeth.
 
@@ -483,7 +477,7 @@ Roger was already leaning in, his Strad held at the ready, his eyes narrowed wit
 
 He looked at Celeste. Behind the dark lenses, his eyes were bloodshot, but burning with absolute clarity.
 
-“An F-sharp chord,” David said. “Just intonation. Roger, take the C-sharp in your register—the fourth harmonic on your G string. Celeste, the root on your C string. Catherine, octave above on the D. I'll take the low F-sharp. No open strings. Stop the notes and tune by ear to the room's standing wave. When the beating stops, we lock.”
+“An F-sharp chord,” David said. “Just intonation. Roger, take the C-sharp — the room's fourth harmonic — stop it on your G string. Celeste, the root on your C string. Catherine, octave above on the D. I'll take the low F-sharp. No open strings. Stop the notes and tune by ear to the room's standing wave. When the beating stops, we lock.”
 
 Roger didn't argue. He raised his Stradivarius, his left hand settling onto the fingerboard. “Cathy. On the root.”
 
@@ -493,7 +487,7 @@ Celeste pressed her ear toward the upper bout of her viola. She set her fingers 
 
 The harsh flutter in the room slowed: three hertz... two hertz... one hertz...
 
-Then the beating vanished. Roger's fourth harmonic locked onto the building’s 68.48 Hz fundamental like a key sliding into an oiled mortise lock. The timbers of the chapel seemed to exhale.
+Then the beating vanished. Roger's C-sharp locked onto the fourth harmonic of the building’s 68.48 Hz fundamental like a key sliding into an oiled mortise lock. The timbers of the chapel seemed to exhale.
 
 They were no longer playing against the room. They were coupled to the mechanical skeleton of the hill: to the shale strata, the steam pipes, the iron catwalks, and the cold gorge air.
 
