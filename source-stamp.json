@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-14T19:18:13+00:00",
+  "built_at": "2026-12-14T19:23:22+00:00",
   "source_router_entry": "string_theories_sot",
   "leading_edge": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/",
@@ -8,12 +8,12 @@
     "scenes_applied": 9,
     "files_changed_by_desk": 8,
     "scenes_blocked": 3,
-    "desk_last_edit": "2026-12-14T17:58:20.063159+00:00",
+    "desk_last_edit": "2026-12-14T19:19:25.702500+00:00",
     "note": ""
   },
   "committed_main": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
     "git_ref": "main",
-    "commit": "25238bb7543e6c533df1302b3fb66efa35ddfcb1"
+    "commit": "f31b56d4e6240da2dc5776326f754923f0ab3e48"
   }
 }
