@@ -7,13 +7,13 @@ Title:           The Enduring Legacy
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      2,596
+Word Count:      2,590
 Paragraph Count: 65
 Scene Count:     3
 
-Scene 1: 26.1  The Effect  --  Words 1–1,020  |  Paragraphs 1–24  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-26-scene-01.html
-Scene 2: 26.2  The Impact  --  Words 1,021–1,650  |  Paragraphs 25–34  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-26-scene-02.html
-Scene 3: 26.3  The Reason  --  Words 1,651–2,596  |  Paragraphs 35–65  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-26-scene-03.html
+Scene 1: 26.1  The Effect  --  Words 1–1,020  |  Paragraphs 1–24  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-26-scene-01.html
+Scene 2: 26.2  The Impact  --  Words 1,021–1,650  |  Paragraphs 25–34  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-26-scene-02.html
+Scene 3: 26.3  The Reason  --  Words 1,651–2,590  |  Paragraphs 35–65  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-26-scene-03.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -135,7 +135,7 @@ They embrace, father, mother, child, standing, for a breath, at the center of al
 
 They walk side by side; paths unknown, hearts unbound. Their conversation weaves music and numbers and simple affections (missed trains, favorite foods, childish boasts of who can jump farther), the unspoken confessions of dreams deferred until now.
 
-Every question leads toward other questions, all of them beginning with yes, until the need to ask becomes eternal.
+Every question leads toward other questions until the need to ask becomes eternal.
 
 With each word, the landscape tries to answer: trees lean to listen; rivers shift to embrace memory; the sky fractures into prisms at the sound of laughter.
 
