@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-12-14",
-  "total_words": 124740,
+  "total_words": 124724,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/manifest.json",
   "chapters": [
     {
@@ -1229,7 +1229,7 @@
       "label": "Chapter 26",
       "title": "The Enduring Legacy",
       "subtitle": "",
-      "word_count": 2590,
+      "word_count": 2567,
       "paragraph_count": 65,
       "scene_count": 3,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-26.html",
@@ -1248,7 +1248,7 @@
           "n": 2,
           "heading": "26.2  The Impact",
           "word_start": 1021,
-          "word_end": 1650,
+          "word_end": 1627,
           "para_start": 25,
           "para_end": 34,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-26-scene-02.html"
@@ -1256,8 +1256,8 @@
         {
           "n": 3,
           "heading": "26.3  The Reason",
-          "word_start": 1651,
-          "word_end": 2590,
+          "word_start": 1628,
+          "word_end": 2567,
           "para_start": 35,
           "para_end": 65,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-26-scene-03.html"
@@ -1347,7 +1347,7 @@
       "label": "Appendix",
       "title": "Field Protocol #47: Tonal Activation",
       "subtitle": "",
-      "word_count": 742,
+      "word_count": 749,
       "paragraph_count": 64,
       "scene_count": 2,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/appendix.html",
@@ -1366,7 +1366,7 @@
           "n": 2,
           "heading": "Field Protocol #47 | Operational Manual",
           "word_start": 206,
-          "word_end": 742,
+          "word_end": 749,
           "para_start": 7,
           "para_end": 64,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/appendix-scene-02.html"
@@ -1378,7 +1378,7 @@
   "source": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
     "git_ref": "main",
-    "commit": "6e7fbb6e93e8748f1f63702a6dac161bce195b73"
+    "commit": "25238bb7543e6c533df1302b3fb66efa35ddfcb1"
   },
   "leadingEdge": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json"
 }
