@@ -2,7 +2,7 @@
   "title": "String Theory",
   "author": "Gabriel McPherson",
   "built": "2026-12-14",
-  "total_words": 124746,
+  "total_words": 124740,
   "manifest_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/manifest.json",
   "chapters": [
     {
@@ -1229,7 +1229,7 @@
       "label": "Chapter 26",
       "title": "The Enduring Legacy",
       "subtitle": "",
-      "word_count": 2596,
+      "word_count": 2590,
       "paragraph_count": 65,
       "scene_count": 3,
       "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-26.html",
@@ -1257,7 +1257,7 @@
           "n": 3,
           "heading": "26.3  The Reason",
           "word_start": 1651,
-          "word_end": 2596,
+          "word_end": 2590,
           "para_start": 35,
           "para_end": 65,
           "html_url": "https://gabrielmcp78.github.io/string-theory-chapters/main/chapters/chapter-26-scene-03.html"
@@ -1378,7 +1378,7 @@
   "source": {
     "url": "https://gabrielmcp78.github.io/string-theory-chapters/main/",
     "git_ref": "main",
-    "commit": "0f97e0c284e5330bae4c7348a5e1d74f0b2acf1e"
+    "commit": "6e7fbb6e93e8748f1f63702a6dac161bce195b73"
   },
   "leadingEdge": "https://gabrielmcp78.github.io/string-theory-chapters/manifest.json"
 }
