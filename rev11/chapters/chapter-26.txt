@@ -7,13 +7,13 @@ Title:           The Enduring Legacy
 ========================================================================
 CHAPTER MANIFEST
 ----------------------------------------
-Word Count:      2,567
+Word Count:      2,596
 Paragraph Count: 65
 Scene Count:     3
 
-Scene 1: 26.1  The Effect  --  Words 1–1,020  |  Paragraphs 1–24  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-26-scene-01.html
-Scene 2: 26.2  The Impact  --  Words 1,021–1,627  |  Paragraphs 25–34  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-26-scene-02.html
-Scene 3: 26.3  The Reason  --  Words 1,628–2,567  |  Paragraphs 35–65  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/chapters/chapter-26-scene-03.html
+Scene 1: 26.1  The Effect  --  Words 1–1,020  |  Paragraphs 1–24  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-26-scene-01.html
+Scene 2: 26.2  The Impact  --  Words 1,021–1,650  |  Paragraphs 25–34  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-26-scene-02.html
+Scene 3: 26.3  The Reason  --  Words 1,651–2,596  |  Paragraphs 35–65  |  URL: https://gabrielmcp78.github.io/string-theory-chapters/rev11/chapters/chapter-26-scene-03.html
 ========================================================================
 
 --- CHAPTER TEXT BEGINS ---
@@ -84,7 +84,7 @@ In a glassed rooftop garden above Mumbai, a woman moves among hydroponic vines, 
 
 On a windblown Reykjavik playground, two boys assemble a sculpture from scrap. Their language is Icelandic, English, and the universal idiom of forbidden friendship. Every joint is determined by a dice-like app on a wristband, the dice weighted by rules: Fibonacci, overtone series, snippets from an open-source repo called The Universal Playground. When they strike the finished form, it rings: a tone so pure even the snowflakes seem to harmonize as they fall.
 
-Hands touch, eyes widen, and an old problem admits a new approach. Nobody says ‘interdisciplinary’ anymore; the word is as obsolete as ‘dial-up.’ Each discipline, an octave in an ever-expanding spectrum.
+Everywhere, the effect is the same: hands touch, eyes widen, and an old problem admits a new approach. Nobody says ‘interdisciplinary’ anymore; the word is as obsolete as ‘dial-up.’ Each discipline is an octave in a spectrum; every act, a calculation, a melody, a harvest, a lesson, ripples outward in resonance with the whole.
 
 And so, on this new Earth, there are no monuments to honor, no manifestos to extoll or explain the dreams of Professor David Lang. His discoveries exist as a gentle, persistent hum, a sound so pervasive it is indistinguishable from silence until the moment you realize you are listening.
 
@@ -135,7 +135,7 @@ They embrace, father, mother, child, standing, for a breath, at the center of al
 
 They walk side by side; paths unknown, hearts unbound. Their conversation weaves music and numbers and simple affections (missed trains, favorite foods, childish boasts of who can jump farther), the unspoken confessions of dreams deferred until now.
 
-Every question leads toward other questions until the need to ask becomes eternal.
+Every question leads toward other questions, all of them beginning with yes, until the need to ask becomes eternal.
 
 With each word, the landscape tries to answer: trees lean to listen; rivers shift to embrace memory; the sky fractures into prisms at the sound of laughter.
 
